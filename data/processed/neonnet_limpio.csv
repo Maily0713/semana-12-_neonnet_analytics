@@ -1,0 +1,5 @@
+usuario_id,nombre_usuario,tipo_cuenta,likes,donaciones_recibidas
+1,neon_samurai,Premium,150.0,100.0
+1,neon_samurai,Premium,20.0,25.5
+2,cyber_punk,Basica,5.0,0.0
+3,ghost_shell,Premium,300.0,500.0
